@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Mains de Bargani — Rénovation intérieure & finitions soignées</title>
+  <meta name="description" content="Les Mains de Bargani — entreprise artisanale de rénovation intérieure : peinture, enduit, carrelage, plomberie et rénovation complète. Finitions soignées, devis gratuit." />
+  <meta name="theme-color" content="#0E2B3B" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Les Mains de Bargani — Rénovation intérieure" />
+  <meta property="og:description" content="Peinture, enduit, carrelage, plomberie et rénovation intérieure sur mesure. Des finitions soignées, des rénovations durables." />
+  <meta property="og:image" content="logo.png" />
+
+  <!-- Fonts: Sora (display, géométrique) · Hanken Grotesk (texte) · IBM Plex Mono (annotations techniques) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Indicateur de progression de lecture -->
+  <div class="scrollbar" aria-hidden="true"><span id="scrollbar-fill"></span></div>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="brand" href="#accueil" aria-label="Les Mains de Bargani — accueil">
+        <img class="brand__mark" src="logo.png" alt="" />
+        <span class="brand__txt">
+          <span class="brand__name">Les Mains de Bargani</span>
+          <span class="brand__sub">Rénovation intérieure</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#accueil" class="nav__link">Accueil</a>
+        <a href="#prestations" class="nav__link">Prestations</a>
+        <a href="#realisations" class="nav__link">Réalisations</a>
+        <a href="#apropos" class="nav__link">À propos</a>
+        <a href="#contact" class="nav__link">Contact</a>
+        <a href="#contact" class="btn btn--accent nav__cta">Demander un devis</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="accueil">
+      <!-- repères graphiques de plan -->
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="reg reg--tl" aria-hidden="true"></div>
+      <div class="reg reg--tr" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="kicker reveal" data-rd="0">
+            <span class="kicker__dot"></span>
+            Entreprise artisanale de rénovation intérieure
+          </p>
+
+          <h1 class="hero__title reveal" data-rd="1">
+            <span class="line">Donner une</span>
+            <span class="line">nouvelle vie</span>
+            <span class="line">à vos <em>intérieurs</em></span>
+          </h1>
+
+          <p class="hero__lead reveal" data-rd="2">
+            Peinture, enduit, carrelage, plomberie et rénovation intérieure
+            sur mesure. Un savoir-faire de terrain au service de finitions
+            nettes et durables.
+          </p>
+
+          <div class="hero__actions reveal" data-rd="3">
+            <a href="#contact" class="btn btn--accent btn--lg">Demander un devis</a>
+            <a href="#realisations" class="btn btn--ghost btn--lg">
+              Voir les réalisations
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <dl class="hero__stats reveal" data-rd="4">
+            <div class="stat">
+              <dt class="stat__num">27<span class="stat__plus">·</span>76</dt>
+              <dd class="stat__label">Eure &amp; Seine-Maritime</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__num">Gratuit</dt>
+              <dd class="stat__label">Devis sans engagement</dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__num"><span class="count" data-to="48">0</span>&nbsp;h</dt>
+              <dd class="stat__label">Réponse rapide</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- visuel principal : photo réelle d'un chantier terminé -->
+        <div class="hero__visual reveal" data-rd="2">
+          <figure class="media media--tall" data-label="CHANTIER LIVRÉ" data-spec="HERO · Rénovation complète">
+            <img src="images/hero.jpg" alt="Chantier de rénovation intérieure terminé par Les Mains de Bargani" onerror="this.classList.add('media-img--missing')" />
+          </figure>
+          <div class="hero__tag mono">N°001 — RÉALISATION SIGNATURE</div>
+          <div class="hero__measure" aria-hidden="true"><span class="mono">A&nbsp;—&nbsp;A'</span></div>
+        </div>
+      </div>
+
+      <a href="#avant-apres" class="hero__scroll mono" aria-label="Faire défiler">
+        <span>Défiler</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- bandeau prestations défilant -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Peinture</span><span class="ticker__dot">/</span>
+        <span>Enduit</span><span class="ticker__dot">/</span>
+        <span>Carrelage</span><span class="ticker__dot">/</span>
+        <span>Plomberie</span><span class="ticker__dot">/</span>
+        <span>Rénovation complète</span><span class="ticker__dot">/</span>
+        <span>Remise en état après sinistre</span><span class="ticker__dot">/</span>
+        <span>Travaux sur mesure</span><span class="ticker__dot">/</span>
+        <span>Peinture</span><span class="ticker__dot">/</span>
+        <span>Enduit</span><span class="ticker__dot">/</span>
+        <span>Carrelage</span><span class="ticker__dot">/</span>
+        <span>Plomberie</span><span class="ticker__dot">/</span>
+        <span>Rénovation complète</span><span class="ticker__dot">/</span>
+        <span>Remise en état après sinistre</span><span class="ticker__dot">/</span>
+        <span>Travaux sur mesure</span><span class="ticker__dot">/</span>
+      </div>
+    </div>
+
+    <!-- ============================== AVANT / APRÈS ============================== -->
+    <section class="section section--ba" id="avant-apres">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="sec-head__index mono">01</span>
+          <span class="sec-head__kicker mono">Comparatif</span>
+          <h2 class="sec-head__title">Avant<span class="slash"> / </span>Après</h2>
+          <p class="sec-head__lead">
+            La preuve par l'image. Faites glisser le curseur pour mesurer la
+            transformation, du support brut à la finition livrée.
+          </p>
+        </header>
+
+        <div class="ba reveal">
+          <div class="ba__stage" id="ba-stage" role="group" aria-label="Comparateur avant / après">
+            <figure class="media ba__after" id="ba-after" data-label="APRÈS" data-spec="SALON · Après travaux">
+              <img src="images/apres-salon.jpg" alt="Après rénovation" onerror="this.classList.add('media-img--missing')" />
+            </figure>
+            <figure class="media ba__before" id="ba-before" data-label="AVANT" data-spec="SALON · Avant travaux">
+              <img src="images/avant-salon.jpg" alt="Avant rénovation" onerror="this.classList.add('media-img--missing')" />
+            </figure>
+
+            <div class="ba__tag ba__tag--before mono">AVANT</div>
+            <div class="ba__tag ba__tag--after mono">APRÈS</div>
+
+            <button class="ba__handle" id="ba-handle" type="button" aria-label="Déplacer le comparateur" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" role="slider" tabindex="0">
+              <span class="ba__handle-line"></span>
+              <span class="ba__handle-grip">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </div>
+
+          <div class="ba__scenes" id="ba-scenes" role="tablist" aria-label="Choisir une pièce">
+            <button class="ba__scene is-active" data-scene="salon" role="tab" aria-selected="true">Salon</button>
+            <button class="ba__scene" data-scene="cuisine" role="tab" aria-selected="false">Cuisine</button>
+            <button class="ba__scene" data-scene="sdb" role="tab" aria-selected="false">Salle de bain</button>
+            <button class="ba__scene" data-scene="mur" role="tab" aria-selected="false">Murs &amp; finitions</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PRESTATIONS ============================== -->
+    <section class="section section--serv" id="prestations">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="sec-head__index mono">02</span>
+          <span class="sec-head__kicker mono">Savoir-faire</span>
+          <h2 class="sec-head__title">Prestations</h2>
+          <p class="sec-head__lead">
+            Chaque corps de métier exécuté avec la même exigence. Sélectionnez
+            une prestation pour en voir le détail.
+          </p>
+        </header>
+
+        <div class="serv reveal">
+          <ol class="serv__list" id="serv-list">
+            <li class="serv__item is-active" data-serv="0">
+              <span class="serv__idx mono">01</span>
+              <span class="serv__name">Peinture</span>
+              <svg class="serv__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </li>
+            <li class="serv__item" data-serv="1">
+              <span class="serv__idx mono">02</span>
+              <span class="serv__name">Enduit</span>
+              <svg class="serv__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </li>
+            <li class="serv__item" data-serv="2">
+              <span class="serv__idx mono">03</span>
+              <span class="serv__name">Carrelage</span>
+              <svg class="serv__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </li>
+            <li class="serv__item" data-serv="3">
+              <span class="serv__idx mono">04</span>
+              <span class="serv__name">Plomberie</span>
+              <svg class="serv__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </li>
+            <li class="serv__item" data-serv="4">
+              <span class="serv__idx mono">05</span>
+              <span class="serv__name">Rénovation complète</span>
+              <svg class="serv__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </li>
+            <li class="serv__item" data-serv="5">
+              <span class="serv__idx mono">06</span>
+              <span class="serv__name">Remise en état après sinistre</span>
+              <svg class="serv__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </li>
+            <li class="serv__item" data-serv="6">
+              <span class="serv__idx mono">07</span>
+              <span class="serv__name">Travaux intérieurs sur mesure</span>
+              <svg class="serv__arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </li>
+          </ol>
+
+          <div class="serv__viewer">
+            <figure class="media media--serv" id="serv-media" data-label="PEINTURE" data-spec="01 · Préparation & application">
+              <img src="images/prestation-peinture.jpg" alt="Prestation de peinture" onerror="this.classList.add('media-img--missing')" />
+            </figure>
+            <div class="serv__panel">
+              <span class="serv__panel-idx mono" id="serv-panel-idx">01 / 07</span>
+              <h3 class="serv__panel-title" id="serv-title">Peinture</h3>
+              <p class="serv__panel-text" id="serv-text">
+                Préparation rigoureuse des supports et application soignée.
+                Finitions mates ou satinées pour des murs nets, réguliers et durables.
+              </p>
+              <ul class="serv__tags" id="serv-tags">
+                <li>Préparation des supports</li>
+                <li>Finitions mates &amp; satinées</li>
+                <li>Murs &amp; plafonds</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== RÉALISATIONS ============================== -->
+    <section class="section section--gallery" id="realisations">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="sec-head__index mono">03</span>
+          <span class="sec-head__kicker mono">Portfolio</span>
+          <h2 class="sec-head__title">Réalisations</h2>
+          <p class="sec-head__lead">
+            Une sélection de chantiers, de finitions et de détails. Filtrez par
+            type de projet.
+          </p>
+        </header>
+
+        <div class="filters reveal" id="filters" role="tablist" aria-label="Filtrer les réalisations">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">Tous</button>
+          <button class="filter" data-filter="peinture" role="tab" aria-selected="false">Peinture</button>
+          <button class="filter" data-filter="sdb" role="tab" aria-selected="false">Salle de bain</button>
+          <button class="filter" data-filter="cuisine" role="tab" aria-selected="false">Cuisine</button>
+          <button class="filter" data-filter="plomberie" role="tab" aria-selected="false">Plomberie</button>
+          <button class="filter" data-filter="renovation" role="tab" aria-selected="false">Rénovation</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+          <!-- items injectés / décrits ci-dessous ; cliquables pour agrandir -->
+          <article class="card reveal" data-cat="renovation peinture" data-img="images/real-01.jpg" data-title="Séjour entièrement rénové" data-meta="Rénovation complète · Après travaux">
+            <figure class="media" data-label="SÉJOUR" data-spec="Rénovation complète"><img src="images/real-01.jpg" alt="Séjour entièrement rénové avec cheminée" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Rénovation</span><h3 class="card__title">Séjour entièrement rénové</h3></div>
+          </article>
+
+          <article class="card reveal" data-cat="sdb renovation" data-img="images/real-02.jpg" data-title="Salle de bain rénovée" data-meta="Salle de bain · Après travaux">
+            <figure class="media" data-label="SALLE DE BAIN" data-spec="Rénovation complète"><img src="images/real-02.jpg" alt="Salle de bain entièrement rénovée" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Salle de bain</span><h3 class="card__title">Salle de bain rénovée</h3></div>
+          </article>
+
+          <article class="card reveal" data-cat="cuisine renovation" data-img="images/real-03.jpg" data-title="Cuisine repensée" data-meta="Cuisine · Après travaux">
+            <figure class="media" data-label="CUISINE" data-spec="Rénovation complète"><img src="images/real-03.jpg" alt="Cuisine entièrement rénovée" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Cuisine</span><h3 class="card__title">Cuisine repensée</h3></div>
+          </article>
+
+          <article class="card reveal" data-cat="peinture" data-img="images/real-04.jpg" data-title="Murs repris &amp; mis en peinture" data-meta="Peinture · Finition">
+            <figure class="media" data-label="PEINTURE" data-spec="Reprise & mise en peinture"><img src="images/real-04.jpg" alt="Murs repris et mis en peinture" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Peinture</span><h3 class="card__title">Murs repris &amp; peints</h3></div>
+          </article>
+
+          <article class="card reveal" data-cat="peinture renovation" data-img="images/real-05.jpg" data-title="Enduit &amp; lissage" data-meta="Enduit · Préparation des supports">
+            <figure class="media" data-label="ENDUIT" data-spec="Lissage & rebouchage"><img src="images/real-05.jpg" alt="Mur en cours d'enduit et de lissage" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Enduit</span><h3 class="card__title">Enduit &amp; lissage</h3></div>
+          </article>
+
+          <article class="card reveal" data-cat="plomberie sdb" data-img="images/real-06.jpg" data-title="Recherche &amp; réparation de fuite" data-meta="Plomberie · Dégât des eaux">
+            <figure class="media" data-label="PLOMBERIE" data-spec="Recherche de fuite"><img src="images/real-06.jpg" alt="Intervention plomberie après dégât des eaux" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Plomberie</span><h3 class="card__title">Recherche &amp; réparation de fuite</h3></div>
+          </article>
+
+          <article class="card reveal" data-cat="renovation plomberie" data-img="images/real-07.jpg" data-title="Reprise après dégât des eaux" data-meta="Remise en état · Dépose placo">
+            <figure class="media" data-label="APRÈS SINISTRE" data-spec="Dépose placo humide"><img src="images/real-07.jpg" alt="Reprise de cloison après dégât des eaux" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Remise en état</span><h3 class="card__title">Reprise après dégât des eaux</h3></div>
+          </article>
+
+          <article class="card reveal" data-cat="plomberie" data-img="images/real-08.jpg" data-title="Placo BA15 anti-humidité" data-meta="Plomberie · Placo hydrofuge">
+            <figure class="media" data-label="PLOMBERIE" data-spec="Placo BA15 anti-humidité"><img src="images/real-08.jpg" alt="Pose de placo BA15 anti-humidité après fuite" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Plomberie</span><h3 class="card__title">Placo hydrofuge &amp; reprise</h3></div>
+          </article>
+
+          <article class="card reveal" data-cat="renovation" data-img="images/real-09.jpg" data-title="Séjour — avant travaux" data-meta="Rénovation · Avant / Après">
+            <figure class="media" data-label="AVANT" data-spec="Séjour — avant travaux"><img src="images/real-09.jpg" alt="Séjour avant rénovation" loading="lazy" onerror="this.classList.add('media-img--missing')" /></figure>
+            <div class="card__cap"><span class="card__tag mono">Avant / Après</span><h3 class="card__title">Le même séjour, avant</h3></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROCESSUS ============================== -->
+    <section class="section section--process" id="processus">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <span class="sec-head__index mono">04</span>
+          <span class="sec-head__kicker mono">Méthode</span>
+          <h2 class="sec-head__title">Le déroulé d'un chantier</h2>
+          <p class="sec-head__lead">
+            Un carnet de suivi clair, de la première prise de contact à la
+            livraison. Vous savez toujours où en est votre projet.
+          </p>
+        </header>
+
+        <ol class="process">
+          <li class="process__step reveal">
+            <span class="process__num mono">01</span>
+            <div class="process__body">
+              <h3 class="process__title">Premier échange</h3>
+              <p class="process__text">On comprend votre besoin, vos contraintes et votre budget. Sans engagement.</p>
+            </div>
+            <span class="process__node" aria-hidden="true"></span>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num mono">02</span>
+            <div class="process__body">
+              <h3 class="process__title">Visite du chantier</h3>
+              <p class="process__text">Prise de mesures et relevé technique sur place pour évaluer précisément les travaux.</p>
+            </div>
+            <span class="process__node" aria-hidden="true"></span>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num mono">03</span>
+            <div class="process__body">
+              <h3 class="process__title">Devis détaillé</h3>
+              <p class="process__text">Un chiffrage transparent, poste par poste, sans surprise. Vous validez en toute clarté.</p>
+            </div>
+            <span class="process__node" aria-hidden="true"></span>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num mono">04</span>
+            <div class="process__body">
+              <h3 class="process__title">Réalisation</h3>
+              <p class="process__text">Exécution soignée, chantier propre et tenu dans les délais. Suivi régulier.</p>
+            </div>
+            <span class="process__node" aria-hidden="true"></span>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num mono">05</span>
+            <div class="process__body">
+              <h3 class="process__title">Livraison</h3>
+              <p class="process__text">Contrôle des finitions ensemble, nettoyage et remise des clés d'un intérieur prêt à vivre.</p>
+            </div>
+            <span class="process__node" aria-hidden="true"></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== À PROPOS ============================== -->
+    <section class="section section--about" id="apropos">
+      <div class="wrap about">
+        <div class="about__visual reveal">
+          <figure class="media media--tall" data-label="PRÉSENTATION" data-spec="Dossier Les Mains de Bargani">
+            <img src="images/artisan.jpg" alt="Présentation Les Mains de Bargani — réalisations avant / après" onerror="this.classList.add('media-img--missing')" />
+          </figure>
+          <div class="about__badge">
+            <span class="about__badge-num mono">EST.</span>
+            <span class="about__badge-yr">Bargani</span>
+          </div>
+        </div>
+
+        <div class="about__copy reveal">
+          <span class="sec-head__index mono">05</span>
+          <span class="sec-head__kicker mono">À propos</span>
+          <h2 class="about__title">Un artisan proche,<br />sérieux et méticuleux.</h2>
+          <p class="about__text">
+            Les Mains de Bargani, c'est avant tout un savoir-faire de terrain
+            mis au service de votre intérieur. Chaque chantier est traité avec
+            la même rigueur&nbsp;: préparation soignée, exécution précise et
+            finitions contrôlées.
+          </p>
+          <p class="about__text">
+            Pas de discours, des résultats. Nous privilégions la proximité,
+            l'écoute et un accompagnement clair du premier échange jusqu'à la
+            livraison. Votre satisfaction se mesure à la qualité de ce qui reste
+            une fois le chantier terminé.
+          </p>
+
+          <ul class="about__values">
+            <li><span class="mono">·</span> Proximité &amp; écoute</li>
+            <li><span class="mono">·</span> Sérieux &amp; ponctualité</li>
+            <li><span class="mono">·</span> Qualité d'exécution</li>
+            <li><span class="mono">·</span> Accompagnement de A à Z</li>
+          </ul>
+
+          <a href="#contact" class="btn btn--dark btn--lg">Discuter de mon projet</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TÉMOIGNAGES ============================== -->
+    <section class="section section--testi" id="temoignages">
+      <div class="wrap">
+        <header class="sec-head sec-head--center reveal">
+          <span class="sec-head__index mono">06</span>
+          <span class="sec-head__kicker mono">Confiance</span>
+          <h2 class="sec-head__title">Ils nous ont confié<br />leur intérieur</h2>
+        </header>
+
+        <div class="testi">
+          <figure class="quote reveal">
+            <div class="quote__mark" aria-hidden="true">”</div>
+            <blockquote class="quote__text">Travail impeccable et délais respectés. L'équipe est sérieuse, propre et à l'écoute du début à la fin.</blockquote>
+            <figcaption class="quote__by">
+              <span class="quote__name">Sophie M.</span>
+              <span class="quote__role mono">Rénovation appartement</span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <div class="quote__mark" aria-hidden="true">”</div>
+            <blockquote class="quote__text">Une salle de bain entièrement refaite, finitions parfaites jusque dans les moindres détails. Je recommande sans hésiter.</blockquote>
+            <figcaption class="quote__by">
+              <span class="quote__name">Karim B.</span>
+              <span class="quote__role mono">Salle de bain</span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <div class="quote__mark" aria-hidden="true">”</div>
+            <blockquote class="quote__text">Ponctuels, méticuleux et de bon conseil. Le résultat dépasse nos attentes, on a redécouvert notre cuisine.</blockquote>
+            <figcaption class="quote__by">
+              <span class="quote__name">Laure &amp; Thomas</span>
+              <span class="quote__role mono">Cuisine</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section section--contact" id="contact">
+      <div class="contact__grid-bg" aria-hidden="true"></div>
+      <div class="wrap contact">
+        <div class="contact__intro reveal">
+          <span class="sec-head__index mono">07</span>
+          <span class="sec-head__kicker mono">Devis gratuit</span>
+          <h2 class="contact__title">Parlons de votre projet.</h2>
+          <p class="contact__lead">
+            Décrivez-nous votre besoin en quelques lignes. Nous revenons vers
+            vous rapidement avec un premier retour et un rendez-vous.
+          </p>
+
+          <ul class="contact__info">
+            <li>
+              <span class="contact__info-k mono">Téléphone</span>
+              <a class="contact__info-v" href="tel:+33652558551">06&nbsp;52&nbsp;55&nbsp;85&nbsp;51</a>
+            </li>
+            <li>
+              <span class="contact__info-k mono">Zone d'intervention</span>
+              <span class="contact__info-v">Eure (27) &amp; Seine-Maritime (76)</span>
+            </li>
+            <li>
+              <span class="contact__info-k mono">Instagram</span>
+              <a class="contact__info-v" href="https://www.instagram.com/lesmainsdebargani/" target="_blank" rel="noopener">@lesmainsdebargani</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="form" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="f-nom">Nom <span class="req">*</span></label>
+              <input id="f-nom" name="nom" type="text" autocomplete="name" required placeholder="Votre nom" />
+            </div>
+            <div class="field">
+              <label for="f-tel">Téléphone <span class="req">*</span></label>
+              <input id="f-tel" name="tel" type="tel" autocomplete="tel" required placeholder="06 00 00 00 00" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="vous@email.com" />
+          </div>
+
+          <div class="field">
+            <label for="f-type">Type de projet</label>
+            <div class="select">
+              <select id="f-type" name="type">
+                <option value="">Sélectionnez…</option>
+                <option>Peinture</option>
+                <option>Enduit</option>
+                <option>Carrelage</option>
+                <option>Plomberie</option>
+                <option>Rénovation complète</option>
+                <option>Remise en état après sinistre</option>
+                <option>Travaux sur mesure</option>
+              </select>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-msg">Message</label>
+            <textarea id="f-msg" name="message" rows="4" placeholder="Décrivez votre projet : pièce(s), surface approximative, délais souhaités…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--accent btn--lg btn--block">Obtenir mon devis</button>
+          <p class="form__note mono">Ou appelez directement le <a href="tel:+33652558551">06&nbsp;52&nbsp;55&nbsp;85&nbsp;51</a> · Devis gratuit &amp; sans engagement</p>
+
+          <div class="form__success" id="form-success" hidden>
+            <strong>Merci, votre demande est prête à être envoyée.</strong>
+            <span>WhatsApp s'ouvre avec le récapitulatif pré-rempli — il ne reste qu'à l'envoyer. À très vite&nbsp;!</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__brand">
+        <img class="footer__logo" src="logo.png" alt="Les Mains de Bargani" />
+        <p class="footer__sign">Des finitions soignées.<br />Des rénovations durables.</p>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__h mono">Contact</span>
+        <a href="tel:+33652558551">06 52 55 85 51</a>
+        <a href="https://www.instagram.com/lesmainsdebargani/" target="_blank" rel="noopener">@lesmainsdebargani</a>
+        <span>Eure (27) · Seine-Maritime (76)</span>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__h mono">Prestations</span>
+        <a href="#prestations">Peinture &amp; enduit</a>
+        <a href="#prestations">Carrelage</a>
+        <a href="#prestations">Plomberie</a>
+        <a href="#prestations">Rénovation complète</a>
+      </div>
+
+      <div class="footer__col">
+        <span class="footer__h mono">Suivez le chantier</span>
+        <a href="https://www.instagram.com/lesmainsdebargani/" target="_blank" rel="noopener">Instagram @lesmainsdebargani</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#contact">Demander un devis</a>
+      </div>
+    </div>
+
+    <div class="wrap footer__bottom">
+      <span class="mono">© <span id="year">2026</span> Les Mains de Bargani — Tous droits réservés</span>
+      <a href="#" class="footer__legal">Mentions légales</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox réalisations -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lightbox-close" aria-label="Fermer">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <figure class="lightbox__media media" id="lightbox-media" data-label="" data-spec="">
+      <img src="" alt="" id="lightbox-img" onerror="this.classList.add('media-img--missing')" />
+    </figure>
+    <div class="lightbox__cap"><span class="mono" id="lightbox-meta"></span><span id="lightbox-title"></span></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
